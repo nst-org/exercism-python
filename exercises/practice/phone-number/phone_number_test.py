@@ -8,7 +8,7 @@ from phone_number import (
     PhoneNumber,
 )
 
-
+# Run this test file from this directory with: python3 -m unittest phone_number_test.py
 class PhoneNumberTest(unittest.TestCase):
     def test_cleans_the_number(self):
         number = PhoneNumber("(223) 456-7890").number
