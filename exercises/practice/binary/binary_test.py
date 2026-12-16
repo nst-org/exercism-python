@@ -54,6 +54,7 @@ class BinaryTest(unittest.TestCase):
             parse_binary("nope10")
         self.assertEqual(type(err.exception), ValueError)
         self.assertEqual(err.exception.args[0], "Invalid binary literal: nope10")
+        
 
 if __name__ == '__main__':
     unittest.main()
