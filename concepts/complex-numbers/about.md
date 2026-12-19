@@ -241,7 +241,7 @@ If you are reading this on any sort of screen, you are utterly dependent on some
     - FFT is an application of complex numbers, and it is in _everything_ connected to sound transmission, audio processing, photos, and video.
 
     - MP3 and other audio formats use FFT for compression, ensuring more audio can fit within a smaller storage space.
-    - JPEG compression and MP4 video, among many other image and video formats, also use FTT for compression.
+    - JPEG compression and MP4 video, among many other image and video formats, also use FFT for compression.
 
     - FFT is also deployed in the digital filters that allow cellphone towers to separate your personal cell signal from everyone else's.
 
