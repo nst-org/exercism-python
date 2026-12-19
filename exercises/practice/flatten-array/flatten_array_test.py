@@ -20,6 +20,7 @@ class FlattenArrayTest(unittest.TestCase):
         expected = [0, 1, 2]
         self.assertEqual(flatten(inputs), expected)
 
+    # Checks that empty lists nested inside each other flatten to an empty list.
     def test_flattens_a_nested_array(self):
         inputs = [[[]]]
         expected = []
