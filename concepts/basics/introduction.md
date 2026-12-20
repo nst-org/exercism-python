@@ -51,6 +51,19 @@ Using `SCREAMING_SNAKE_CASE` signals to anyone reading the code that the name sh
 Constants should be defined at a [module][module] (file) level, and are typically visible to all functions and classes in a program.
 
 
+```python
+# A constant defined at the top of a module (file).
+>>> MAX_RETRIES = 3
+>>> print(MAX_RETRIES)
+3
+
+# Python will not stop you from re-assigning a constant, but you should not do this.
+>>> MAX_RETRIES = 10
+>>> print(MAX_RETRIES)
+10
+```
+
+
 
 ## Functions
 
